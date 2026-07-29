@@ -19,7 +19,7 @@
 
 ## 🛡️ Executive Summary
 
-With a robust background in IT Infrastructure and Operating Systems, I leverage my deep understanding of how networks and systems are built to defend them effectively. I don't just apply security tools; I understand the underlying architecture they protect.
+With a background in IT Infrastructure and Operating Systems, I leverage my understanding of how networks and systems are built to defend them effectively. I don't just apply security tools; I understand the underlying architecture they protect.
 
 My current focus lies in **Security Operations (SOC)**, **Threat Hunting**, and **Blue Team** methodologies. I am driven by an analytical mindset, precision in problem-solving, and a commitment to continuous learning within the evolving threat landscape.
 
