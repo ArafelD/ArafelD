@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Rafael Dias</h1>
-  <h3>Cybersecurity Analyst | Blue Team | SOC</h3>
+  <h3>Cybersecurity Analyst | SOC & Detection Engineering</h3>
 </div>
 
 <div align="center">
@@ -12,7 +12,7 @@
 <br>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=4FC3F7&center=true&vCenter=true&width=800&lines=Initializing+Security+Protocols...;Analyzing+Threat+Landscape...;Infrastructure+Defense...;Blue+Team+Operations;Continuous+Improvement." alt="Typing Header"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=4FC3F7&center=true&vCenter=true&width=800&lines=Initializing+Security+Protocols...;Analyzing+Threat+Landscape...;Infrastructure+Defense...;SOC+Operations;Continuous+Improvement." alt="Typing Header"/>
 </div>
 
 ---
@@ -23,11 +23,11 @@ With a robust background in IT Infrastructure and Operating Systems, I leverage 
 
 My current focus lies in **Security Operations (SOC)**, **Threat Hunting**, and **Blue Team** methodologies. I am driven by an analytical mindset, precision in problem-solving, and a commitment to continuous learning within the evolving threat landscape.
 
-**Core Focus:** Incident Response • Network Traffic Analysis • Linux Administration • AI Security 
+**Core Focus:** Incident Response • Network Traffic Analysis • Linux Administration • AI Security
 
 ---
 
-## ⚔️ The Arsenal 
+## ⚔️ The Arsenal
 
 ### OS, Automation & Scripting
 <p align="left">
@@ -49,7 +49,19 @@ My current focus lies in **Security Operations (SOC)**, **Threat Hunting**, and 
 
 ---
 
-## 📡 Telemetry & Activity 
+## ✍️ Content & Technical Writing
+
+Beyond code, I write technical articles that translate security concepts for a broader audience — always in dissertative-argumentative prose, without relying on loose bullet points or shallow appeal.
+
+📰 **The Labyrinth of Linux Distros** — Why switching distros can be the best — or the worst — decision of your digital life...
+📰 **"Telemetry as Cartomancy"** — a reflection on the limits of detection based on raw data alone
+📰 **"Misanthropy" incident analysis** — unauthorized access to Brazil's Civil Defense alert system
+
+*Check out the full articles on [LinkedIn](https://www.linkedin.com/in/rafael-dias-5508b886/).*
+
+---
+
+## 📡 Telemetry & Activity
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ArafelD&show_icons=true&theme=tokyonight&hide_border=true&title_color=4FC3F7"/>
@@ -64,10 +76,17 @@ My current focus lies in **Security Operations (SOC)**, **Threat Hunting**, and 
 
 <br>
 
-### ♟️ Strategic Defense Simulation 
+### ♟️ Strategic Defense Simulation
 <div align="center">
-  <!-- Animação do Mate do Louco (Fool's Mate) hospedada na Wikimedia para máxima estabilidade -->
+  <!-- Fool's Mate animation, hosted on Wikimedia for maximum stability -->
   <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Fools_mate_animation.gif" alt="Fool's Mate - Chess Strategy Animation" width="300px" style="border-radius: 10px; border: 2px solid #4FC3F7;"/>
+
+  <!--
+  ⚠️ MANUAL FALLBACK — if the GIF above doesn't load on GitHub:
+  1. Download a chess GIF of your choice (e.g. giphy.com, or record your own game)
+  2. Upload the file to this repository (e.g. /assets/chess.gif)
+  3. Replace the src above with: assets/chess.gif
+  -->
 </div>
 
 <br>
